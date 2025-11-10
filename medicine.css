@@ -1,0 +1,191 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px; /* Base font for scaling */
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4fbf5;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+/* Main container */
+.page-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  width: 100%;
+}
+
+/* Header styles */
+.header-background {
+  background: linear-gradient(135deg, #2e7d32, #66bb6a);
+  padding: 2rem 1rem;
+  text-align: center;
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.header-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  word-wrap: break-word;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Medicine content */
+.medicine-details {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: -1px;
+}
+
+/* Section layout */
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  padding-left: 0.625rem;
+  border-left: 4px solid #81c784;
+  color: #2e7d32;
+}
+
+.section p,
+.section ul {
+  color: #444;
+}
+
+.section p {
+  margin-bottom: 0.75rem;
+}
+
+.section ul {
+  margin-top: 0.5rem;
+  padding-left: 1.25rem;
+  list-style-type: disc;
+}
+
+.section ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* Bilingual list distinction */
+.section ul li strong {
+  display: inline-block;
+  min-width: 80px;
+  font-weight: 600;
+}
+
+/* Footer */
+.footer-background {
+  background-color: #2e7d32;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  border-top: 3px solid #1b5e20;
+  border-radius: 0 0 8px 8px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Responsive: Tablets */
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+
+  .header-container h1 {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .section h2 {
+    font-size: 1.25rem;
+  }
+
+  .medicine-details {
+    padding: 1.5rem;
+  }
+
+  .section ul li strong {
+    display: block;
+    width: auto;
+    margin-bottom: 0.25rem;
+  }
+
+  .page-container {
+    padding: 1.5rem 1rem;
+  }
+}
+
+/* Responsive: Phones */
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+
+  .header-container h1 {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .section h2 {
+    font-size: 1.1rem;
+  }
+
+  .footer-background {
+    font-size: 0.85rem;
+    padding: 0.75rem 0;
+  }
+
+  .medicine-details {
+    padding: 1.25rem;
+  }
+
+  .page-container {
+    padding: 1rem;
+  }
+}
+
+/* Optional: Larger Screens */
+@media (min-width: 1200px) {
+  html {
+    font-size: 17px;
+  }
+
+  .header-container h1 {
+    font-size: 2.8rem;
+  }
+
+  .subtitle {
+    font-size: 1.3rem;
+  }
+}
